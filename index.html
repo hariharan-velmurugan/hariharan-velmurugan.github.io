@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hariharan Velmurugan | Senior React Native Developer</title>
+<style>
+:root{--bg:#f5f6f8;--card:#fff;--text:#0f172a;--muted:#55607a;--accent:#1d4ed8;--accent2:#0ea5a4;--line:#e2e6ee;--hero:#0b1220;--herot:#f1f5ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0e17;--card:#121826;--text:#eaf0ff;--muted:#9aa6c0;--accent:#6ea0ff;--accent2:#34d3d1;--line:#222c42;--hero:#070a12}}
+:root[data-theme="dark"]{--bg:#0a0e17;--card:#121826;--text:#eaf0ff;--muted:#9aa6c0;--accent:#6ea0ff;--accent2:#34d3d1;--line:#222c42;--hero:#070a12}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:inherit}
+.w{max-width:960px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+nav .w{display:flex;justify-content:space-between;align-items:center;height:56px}
+nav b{font-size:15px}
+nav div{display:flex;gap:16px;font-size:14px;overflow-x:auto}
+nav a{text-decoration:none;color:var(--muted);white-space:nowrap}
+.hero{background:var(--hero);color:var(--herot);padding:64px 0 56px}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(52,211,209,.12);color:#5eead4;border:1px solid rgba(52,211,209,.35);border-radius:999px;padding:5px 14px;font-size:13px;font-weight:600}
+.badge i{width:8px;height:8px;border-radius:50%;background:#34d3d1;display:inline-block}
+h1{font-size:clamp(34px,9vw,58px);line-height:1.05;margin:18px 0 10px;letter-spacing:-.02em}
+.role{font-size:clamp(18px,4.5vw,24px);color:#9db4ff;font-weight:600;margin:0 0 16px}
+.lead{color:#b8c3dd;max-width:640px;font-size:17px;margin:0}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.btn{padding:12px 20px;border-radius:10px;border:1px solid rgba(255,255,255,.25);color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.btn.p{background:#2f6bff;border-color:#2f6bff}
+.meta{margin-top:22px;color:#8d9bbb;font-size:14px}
+section{padding:44px 0 8px}
+h2{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin:0 0 6px}
+h2+p.s{font-size:26px;font-weight:700;margin:0 0 22px;line-height:1.25}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:-28px;position:relative}
+@media(min-width:700px){.stats{grid-template-columns:repeat(4,1fr)}}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;box-shadow:0 6px 20px rgba(15,23,42,.06)}
+.stat b{display:block;font-size:28px;color:var(--accent)}
+.stat span{color:var(--muted);font-size:13px}
+.grid{display:grid;gap:14px}
+@media(min-width:700px){.grid{grid-template-columns:1fr 1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 2px;font-size:19px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.pill{display:inline-block;font-size:12px;font-weight:700;color:var(--accent2);background:rgba(14,165,164,.12);border-radius:6px;padding:2px 8px;margin-bottom:10px}
+.card ul{padding-left:18px;margin:8px 0 12px;color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:3px 10px;font-size:13px}
+.tl{border-left:2px solid var(--line);margin-left:6px;padding-left:22px;position:relative}
+.tl::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+.sk{display:grid;gap:12px}
+@media(min-width:700px){.sk{grid-template-columns:1fr 1fr}}
+.sk h4{margin:0 0 10px;font-size:15px}
+.lnk{display:inline-block;margin-top:14px;padding:8px 14px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:14px}
+.ai{display:grid;gap:14px}
+@media(min-width:700px){.ai{grid-template-columns:repeat(3,1fr)}}
+.ai .card{display:flex;align-items:center;gap:14px}
+.ico{flex:none;width:48px;height:48px;border-radius:12px;display:grid;place-items:center;color:#fff}
+.ico svg{width:26px;height:26px}
+.ico.a{background:linear-gradient(135deg,#10a37f,#0b7a5e)}
+.ico.b{background:linear-gradient(135deg,#d97757,#b85a3b)}
+.ico.c{background:linear-gradient(135deg,#2f6bff,#1d4ed8)}
+.ai h3{margin:0;font-size:17px}
+.ai .sub{margin:0}
+.use{display:grid;gap:10px;margin-top:14px}
+@media(min-width:700px){.use{grid-template-columns:1fr 1fr}}
+.use div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--muted);font-size:15px;display:flex;gap:10px;align-items:flex-start}
+.use div::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--accent2);margin-top:9px}
+.cta{background:var(--hero);color:var(--herot);border-radius:18px;padding:36px 24px;text-align:center;margin:44px 0}
+.cta h2{color:#9db4ff}
+.cta p{color:#b8c3dd;max-width:520px;margin:0 auto 20px}
+footer{padding:0 0 40px;color:var(--muted);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<nav><div class="w"><b>HV</b><div><a href="#about">About</a><a href="#work">Projects</a><a href="#exp">Experience</a><a href="#skills">Skills</a><a href="#ai">AI Tools</a><a href="#contact">Contact</a></div></div></nav>
+
+<header class="hero"><div class="w">
+<span class="badge"><i></i>Open to new opportunities</span>
+<h1>Hariharan Velmurugan</h1>
+<p class="role">Senior React Native Developer · iOS and Android</p>
+<p class="lead">I ship production mobile apps end to end, from client requirements to App Store and Play Store release. 4+ years building cross-platform products with React Native, Expo and Firebase.</p>
+<div class="btns"><a class="btn p" href="mailto:hariharanvelmurugan83@gmail.com">Hire me</a><a class="btn" href="#work">View projects</a><a class="btn" href="tel:+919087658974">+91 90876 58974</a></div>
+<p class="meta">Salem, Tamil Nadu, India · Open to remote and relocation</p>
+</div></header>
+
+<main class="w">
+<div class="stats">
+<div class="stat"><b>4 yrs 8 mo</b><span>Professional experience</span></div>
+<div class="stat"><b>8+</b><span>Apps developed</span></div>
+<div class="stat"><b>4+</b><span>Live on App Store and Play Store</span></div>
+<div class="stat"><b>Full cycle</b><span>Requirements to store release</span></div>
+</div>
+
+<section id="about">
+<h2>About</h2><p class="s">Reliable owner of the whole mobile lifecycle</p>
+<p style="color:var(--muted);max-width:720px;margin:0">I build and publish cross-platform apps with React Native and Expo, with deep hands-on work in Redux, REST integrations, Firebase and native builds in Android Studio and Xcode. I work directly with clients on requirements, development, testing and delivery, and I handle store submissions, provisioning profiles, certificates and EAS Build pipelines myself.</p>
+</section>
+
+<section id="work">
+<h2>Featured projects</h2><p class="s">Apps in production and in the stores</p>
+<div class="grid">
+<div class="card"><span class="pill">Live · App Store · Play Store</span><h3>WellCode</h3><p class="sub">Multimedia editing and management</p>
+<ul><li>Secure authentication and media upload, storage and retrieval</li><li>Responsive experience across devices</li></ul>
+<div class="chips"><span class="chip">React Native</span><span class="chip">Redux</span><span class="chip">REST APIs</span></div><a class="lnk" href="https://play.google.com/store/apps/details?id=com.montegrow.wellcode" target="_blank" rel="noopener">View on Google Play →</a><a class="lnk" style="margin-left:8px" href="https://apps.apple.com/us/app/well-code/id6754832829" target="_blank" rel="noopener">View on App Store →</a></div>
+<div class="card"><span class="pill">Live · App Store · Play Store</span><h3>InvoXL</h3><p class="sub">Invoice scanning and management</p>
+<ul><li>Automated invoice data extraction and export</li><li>Secure cloud storage, built for performance and data security</li></ul>
+<div class="chips"><span class="chip">React Native</span><span class="chip">Cloud storage</span></div><a class="lnk" href="https://apps.apple.com/us/app/invoxl/id6740375232" target="_blank" rel="noopener">View on App Store →</a><a class="lnk" style="margin-left:8px" href="https://play.google.com/store/apps/details?id=com.primeophoto.WellCodeScanner" target="_blank" rel="noopener">View on Google Play →</a></div>
+<div class="card"><span class="pill">Live · App Store · Play Store</span><h3>iSpaceTransform</h3><p class="sub">Industrial operations and business processes</p>
+<ul><li>Automates production, maintenance, inventory and supply chain workflows</li><li>Optimized performance and UI for business use</li></ul>
+<div class="chips"><span class="chip">React Native</span><span class="chip">REST APIs</span></div><a class="lnk" href="https://apps.apple.com/us/app/ispacetransform/id1621318823" target="_blank" rel="noopener">View on App Store →</a><a class="lnk" style="margin-left:8px" href="https://play.google.com/store/apps/details?id=com.montegrow.ispace" target="_blank" rel="noopener">View on Google Play →</a></div>
+<div class="card"><span class="pill">Live · App Store · Play Store</span><h3>Azutt.SG</h3><p class="sub">Property search and listings in Singapore</p>
+<ul><li>Search filters, efficient state management and API integration</li><li>Clean interface for property browsing</li></ul>
+<div class="chips"><span class="chip">React Native</span><span class="chip">Redux</span></div><a class="lnk" href="https://apps.apple.com/us/app/azutt-sg/id6448916975" target="_blank" rel="noopener">View on App Store →</a><a class="lnk" style="margin-left:8px" href="https://play.google.com/store/apps/details?id=com.montegrow.azuttagentmobile" target="_blank" rel="noopener">View on Google Play →</a></div>
+</div>
+</section>
+
+<section id="exp">
+<h2>Experience</h2><p class="s">Where I’ve delivered</p>
+<div class="tl card" style="border-radius:0 14px 14px 0">
+<h3>Mobile Application Developer (React Native)</h3>
+<p class="sub">Outsource Infotech · Jan 2022 – Present</p>
+<ul>
+<li>Developed 8+ cross-platform Android and iOS apps with React Native and Expo</li>
+<li>Published 4+ apps on Google Play and the App Store, owning the full release lifecycle</li>
+<li>Implemented Redux and REST APIs for dynamic, data-driven features</li>
+<li>Integrated Firebase and Firestore for auth, real-time data and cloud storage</li>
+<li>Configured native releases in Android Studio and Xcode; managed provisioning profiles, certificates and EAS Build</li>
+<li>Partnered with outsourcing clients from requirements through delivery</li>
+</ul>
+</div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2><p class="s">Tools I use to ship</p>
+<div class="sk">
+<div class="card"><h4>Languages and frameworks</h4><div class="chips"><span class="chip">JavaScript</span><span class="chip">React Native</span><span class="chip">Expo</span><span class="chip">Redux</span><span class="chip">Node.js</span></div></div>
+<div class="card"><h4>Backend and cloud</h4><div class="chips"><span class="chip">Firebase</span><span class="chip">Firestore</span><span class="chip">SQLite</span><span class="chip">REST APIs</span></div></div>
+<div class="card"><h4>Native tooling</h4><div class="chips"><span class="chip">Android Studio</span><span class="chip">Xcode</span><span class="chip">Push Notifications</span></div></div>
+<div class="card"><h4>Release and deployment</h4><div class="chips"><span class="chip">Play Store</span><span class="chip">App Store</span><span class="chip">EAS Build</span><span class="chip">Certificates</span></div></div>
+</div>
+</section>
+
+<section id="ai">
+<h2>AI Tools &amp; AI-Assisted Development</h2><p class="s">Using AI to build faster and smarter</p>
+<div class="ai">
+<div class="card"><span class="ico a"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.8 4.5v9L12 21l-7.8-4.5v-9z"/><path d="M12 8l3.5 2v4L12 16l-3.5-2v-4z"/></svg></span><div><h3>ChatGPT</h3><p class="sub">AI assistant</p></div></div>
+<div class="card"><span class="ico b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v18M3 12h18M5.6 5.6l12.8 12.8M18.4 5.6L5.6 18.4"/></svg></span><div><h3>Claude</h3><p class="sub">AI assistant by Anthropic</p></div></div>
+<div class="card"><span class="ico c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M7 10l3 2.5L7 15M12 15h5"/></svg></span><div><h3>OpenCode</h3><p class="sub">AI coding agent</p></div></div>
+</div>
+<div class="use">
+<div>Improve development productivity</div>
+<div>Get coding suggestions and solutions</div>
+<div>Debug and troubleshoot React Native issues</div>
+<div>Generate ideas for UI/UX improvements</div>
+<div>Understand technical concepts and optimize development workflows</div>
+</div>
+</section>
+
+<section>
+<h2>Education</h2>
+<div class="card"><h3>B.Tech, Information Technology</h3><p class="sub" style="margin:0">Mahendra Engineering College (Autonomous), Mallasamudram, Namakkal</p></div>
+</section>
+
+<div class="cta" id="contact">
+<h2>Contact</h2>
+<p class="s" style="font-size:26px;font-weight:700;margin:0 0 10px">Let’s build your next mobile product</p>
+<p>I’m open to senior React Native roles. Reach out and I’ll reply quickly.</p>
+<div class="btns" style="justify-content:center"><a class="btn p" href="mailto:hariharanvelmurugan83@gmail.com">hariharanvelmurugan83@gmail.com</a><a class="btn" href="tel:+919087658974">+91 90876 58974</a></div>
+</div>
+</main>
+<footer>© Hariharan Velmurugan · Salem, Tamil Nadu</footer>
+</body>
+</html>
